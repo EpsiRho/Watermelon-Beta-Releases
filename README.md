@@ -20,3 +20,10 @@ Planned Support:
 - CarPlay
 - Vision Pro (?)
 
+
+### Install with SideStore
+Add one of these sources in SideStore (Sources → +), then install Watermelon from it. New beta builds show up as updates.
+- iOS 26 and newer: `https://epsirho.com/Watermelon/source.json`
+- iOS 27.3 and newer, with the Siri AI skills: `https://epsirho.com/Watermelon/source-siri.json`
+
+Add only one. Both are the same app, so installing from the other source replaces it. The IPAs are also attached to each [release](https://github.com/EpsiRho/Watermelon-Beta-Releases/releases) if you'd rather sideload by hand.

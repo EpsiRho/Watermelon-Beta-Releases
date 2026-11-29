@@ -1,0 +1,28 @@
+{
+  "name": "Watermelon",
+  "identifier": "com.epsirho.watermelon.source",
+  "subtitle": "Melon's iOS app, for iOS 26 and newer.",
+  "description": "Beta builds of Watermelon for iOS 26 and newer. On iOS 27.3 or newer, add the Watermelon (Siri) source instead for Siri's new AI features.",
+  "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon-Beta-Releases/main/icon.png",
+  "website": "https://github.com/EpsiRho/Watermelon-Beta-Releases",
+  "tintColor": "#E85D75",
+  "apps": [
+    {
+      "name": "Watermelon",
+      "bundleIdentifier": "com.epsirho.watermelon",
+      "developerName": "EpsiRho",
+      "subtitle": "Your Melon server on iPhone.",
+      "localizedDescription": "Watermelon is the iOS app for Melon, the self-hosted music server. Stream and download your library, build playlists and collections, see your listening stats, and play with visualizers and lyrics, at home or away.",
+      "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon-Beta-Releases/main/icon.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
