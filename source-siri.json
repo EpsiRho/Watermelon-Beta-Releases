@@ -17,7 +17,17 @@
       "tintColor": "#E85D75",
       "category": "entertainment",
       "screenshots": [],
-      "versions": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "43",
+          "date": "2026-11-29",
+          "localizedDescription": "First GitHub Actions release of Watermlon IPA.\r\nSupports Melon v0.9.1.0",
+          "downloadURL": "https://github.com/EpsiRho/Watermelon-Beta-Releases/releases/download/Beta-1.0.0.43/Watermelon-Siri.ipa",
+          "size": 9453173,
+          "minOSVersion": "27.3"
+        }
+      ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
